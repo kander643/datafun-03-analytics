@@ -1,0 +1,14 @@
+TITLE Energy and Collisions CER
+Claim
+In an elastic collision, the energy will be conserved.
+Evidence
+The kinetic energy of the ball prior to the collison was
+5 J and the kinetic energy after the collison was 5 J.
+The potential energy prior to the collsion was 0 J.
+The potential energy after the collision was still 0 J.
+When the balls collided they bounced off each other moving
+in opposite directions as the original collison.
+Reasoning
+The conservation of energy states that energy can only be
+transformed, not created or destroyed. As seen in the data
+the total energy before and after was the same thus conserved.
