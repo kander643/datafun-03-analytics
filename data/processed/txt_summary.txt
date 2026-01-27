@@ -1,4 +1,6 @@
 Text File Summary
-Lines: 4319
-Words: 25652
-Characters: 138355
+--------------------
+Lines: 14
+Words: 108
+Characters: 620
+Empty Lines: 0
